@@ -1,12 +1,14 @@
 # Day 1 · Monday 30 November 2026 · Gather
 
-**Anchor talk (10:25):** Language AI for our languages (Dr Ignatius Ezeani)
+**Anchor talk:** Language AI for our languages (Dr Ignatius Ezeani)
 
-| Lab | Time | What you do |
-| --- | --- | --- |
-| 1A: Text as data | 11:00 to 12:10 | Open a notebook, load a table of questions, count words in English and Igbo, and write Igbo letters one consistent way |
-| 1B: Gather (project step 1) | 14:00 to 15:30 | Sort sources into trusted and untrusted, correct a starter knowledge base, and add your own community questions in English and Igbo, each with a source |
+**Spotlight talk (12:30):** Understanding how a community-based Uzondu Microfinance Bank works: strategic business and digital transformation assessment (Fr Cyprian Ezeakunne, Uzondu Microfinance Bank)
 
-**What your group produces today:** `knowledge_base.csv`
+| Lab | Time | Notebook | Open |
+| --- | --- | --- | --- |
+| 1A: Text as data | 11:00 to 12:10 | `lab-a-text-as-data.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UCREL/AI4Impact2026/blob/main/day1-gather/lab-a-text-as-data.ipynb) |
+| 1B: Gather (project step 1) | 14:00 to 15:30 | `lab-b-gather.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/UCREL/AI4Impact2026/blob/main/day1-gather/lab-b-gather.ipynb) |
 
-Notebooks and data are added on the morning of the day.
+**What your group produces today:** `knowledge_base.csv`, with at least 55 questions and answers in English and Igbo, each with a source.
+
+Both notebooks run without internet except the cells marked ⭐ STRETCH.

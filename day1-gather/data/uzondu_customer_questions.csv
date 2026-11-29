@@ -1,0 +1,41 @@
+id,section,question_en,answered_by
+UZQ-01,Account opening and account information,What are the requirements for opening a savings account?,MFB-007
+UZQ-02,Account opening and account information,How can I open an account with Uzondu Microfinance Bank?,MFB-007
+UZQ-03,Account opening and account information,Can I open an account without visiting the bank?,
+UZQ-04,Account opening and account information,How long does it take to open a new account?,
+UZQ-05,Account opening and account information,Can I open an account with my National Identification Number (NIN)?,
+UZQ-06,Account opening and account information,What is the minimum amount required to open a savings account?,MFB-006
+UZQ-07,Account opening and account information,Can a student open an account?,MFB-023
+UZQ-08,Account opening and account information,How can I upgrade my account?,
+UZQ-09,Account opening and account information,Can I open a business account with the bank?,MFB-005
+UZQ-10,Account opening and account information,What is the difference between a savings account and a current account?,
+UZQ-11,"Deposits, withdrawals and transfers",How can I deposit money into my account?,
+UZQ-12,"Deposits, withdrawals and transfers",Can I withdraw money from another branch of the bank?,
+UZQ-13,"Deposits, withdrawals and transfers",What should I do if money is deducted from my account but the recipient does not receive it?,
+UZQ-14,"Deposits, withdrawals and transfers",How long does it take for a transfer to be reversed?,
+UZQ-15,"Deposits, withdrawals and transfers",What should I do if I mistakenly transfer money to the wrong account?,
+UZQ-16,"Deposits, withdrawals and transfers",Why is my account balance different from the amount I expected?,
+UZQ-17,"Deposits, withdrawals and transfers",Are there charges for transferring money to other banks?,
+UZQ-18,"Deposits, withdrawals and transfers",Can I make deposits into my account on weekends?,
+UZQ-19,"Deposits, withdrawals and transfers",What should I do if I cannot withdraw money from my account?,
+UZQ-20,"Deposits, withdrawals and transfers",How can I get my account statement?,
+UZQ-21,Mobile banking and electronic services,How can I download the Uzondu mobile banking app?,MFB-025
+UZQ-22,Mobile banking and electronic services,How do I register on the mobile banking app?,
+UZQ-23,Mobile banking and electronic services,I have forgotten my mobile banking password. How can I reset it?,
+UZQ-24,Mobile banking and electronic services,Why am I unable to log in to my mobile banking app?,
+UZQ-25,Mobile banking and electronic services,Can I transfer money using the mobile banking app?,MFB-025
+UZQ-26,Mobile banking and electronic services,How can I buy airtime or data through the mobile banking app?,MFB-025
+UZQ-27,Mobile banking and electronic services,What should I do if my mobile banking transaction fails?,
+UZQ-28,Mobile banking and electronic services,Can I use the mobile banking app on another phone?,
+UZQ-29,Mobile banking and electronic services,How can I check my account balance without visiting the bank?,MFB-025
+UZQ-30,Mobile banking and electronic services,What should I do if my mobile banking app is not working?,
+UZQ-31,"Loans, savings and other banking services",Does Uzondu Microfinance Bank offer loans?,MFB-016
+UZQ-32,"Loans, savings and other banking services",What are the requirements for obtaining a business loan?,MFB-022
+UZQ-33,"Loans, savings and other banking services",How can I apply for a loan?,
+UZQ-34,"Loans, savings and other banking services",How long does it take for a loan to be approved?,
+UZQ-35,"Loans, savings and other banking services",What is the interest rate on the bank's loans?,MFB-022
+UZQ-36,"Loans, savings and other banking services",Can a small business owner apply for a loan?,MFB-018
+UZQ-37,"Loans, savings and other banking services",Does the bank offer fixed deposit accounts?,MFB-012
+UZQ-38,"Loans, savings and other banking services",What are the benefits of opening a fixed deposit account?,MFB-012
+UZQ-39,"Loans, savings and other banking services",Does the bank provide POS terminals for business owners?,
+UZQ-40,"Loans, savings and other banking services",How can I contact the bank if I have a complaint or need assistance?,MFB-038
