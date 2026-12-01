@@ -1,0 +1,21 @@
+id,topic,question_en,question_ig
+MKT-01,market,How much is a bag of rice today?,Ego ole ka akpa osikapa bụ taa?
+MKT-02,market,Where can I buy fresh tomatoes?,Ebee ka m ga-azụta tomato ọhụrụ?
+MKT-04,market,Is the market open on Sunday?,Ahịa ọ na-emeghe n'ụbọchị Sọnde?
+MKT-05,market,How much is a tuber of yam?,Ego ole ka otu ji bụ?
+MKT-06,market,Can I pay with a bank transfer at the market?,Enwere m ike iji nnyefe ego n'ụlọ akụ kwụọ ụgwọ n'ahịa?
+SCH-01,school,When does the new school term start?,Olee mgbe oge akwụkwọ ọhụrụ na-amalite?
+SCH-03,school,How do I register for WAEC?,Kedu ka m ga-esi deba aha maka WAEC?
+SCH-04,school,What documents do I need for school admission?,Akwụkwọ ndị ole ka m chọrọ maka nnabata n'ụlọ akwụkwọ?
+SCH-05,school,When will the JAMB results be released?,Olee mgbe a ga-ewepụta nsonaazụ JAMB?
+SCH-08,school,How can I help my child with reading at home?,Kedu ka m ga-esi nyere nwa m aka n'ịgụ akwụkwọ n'ụlọ?
+TRN-01,transport,How much is a bus fare from Achina to Awka?,Ego ole ka ụgwọ ụgbọ ala si Achina gaa Ọka bụ?
+TRN-03,transport,Is the road to Ekwulobia passable after the rain?,Ụzọ na-aga Ekwulobia ọ dị mma mgbe mmiri zochara?
+TRN-04,transport,Where can I get a keke near the university?,Ebee ka m ga-enweta keke n'akụkụ mahadum?
+TRN-05,transport,How long does it take to drive to Enugu?,Ogologo oge ole ka ọ na-ewe iji ụgbọ ala gaa Enugu?
+TRN-06,transport,Is there a ban on motorcycles in Awka?,A machibidoro ọgba tum tum iwu n'Ọka?
+WEA-01,weather,Will it rain tomorrow?,Mmiri ọ ga-ezo echi?
+WEA-03,weather,How hot will it be this afternoon?,Ọkụ ga-ekpo ole n'ehihie a?
+WEA-04,weather,When does the harmattan begin?,Olee mgbe ụguru na-amalite?
+WEA-05,weather,Is there a flood warning for our area?,Enwere ịdọ aka na ntị gbasara iju mmiri maka mpaghara anyị?
+WEA-06,weather,Should I plant now or wait for more rain?,Ka m kụọ ugbu a ka m chere ka mmiri zokwuo?
