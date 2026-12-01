@@ -1,0 +1,76 @@
+id,topic,question_en,question_ig,igbo_checked,split
+MKT-01,market,How much is a bag of rice today?,Ego ole ka akpa osikapa bụ taa?,no,train
+MKT-02,market,Where can I buy fresh tomatoes?,Ebee ka m ga-azụta tomato ọhụrụ?,no,train
+MKT-03,market,What time does the market open?,Kedu oge ahịa na-emeghe?,no,test
+MKT-04,market,Is the market open on Sunday?,Ahịa ọ na-emeghe n'ụbọchị Sọnde?,no,train
+MKT-05,market,How much is a tuber of yam?,Ego ole ka otu ji bụ?,no,train
+MKT-06,market,Can I pay with a bank transfer at the market?,Enwere m ike iji nnyefe ego n'ụlọ akụ kwụọ ụgwọ n'ahịa?,no,train
+MKT-07,market,Why has the price of garri gone up?,Gịnị mere ọnụ ahịa gari ji rịgoo elu?,no,test
+MKT-08,market,Which day is the big market day in Achina?,Kedu ụbọchị bụ nnukwu ụbọchị ahịa n'Achina?,no,train
+MKT-09,market,Where can I sell my palm oil?,Ebee ka m ga-ere mmanụ nkwụ m?,no,train
+MKT-10,market,How much is a crate of eggs?,Ego ole ka otu igbe akwa bụ?,no,train
+MKT-11,market,Do traders give a discount if I buy in bulk?,Ndị ahịa ọ na-ebelata ọnụ ma m zụta ọtụtụ?,no,test
+MKT-12,market,Where is the nearest shop that sells phone credit?,Olee ebe ụlọ ahịa kacha nso na-ere kaadị ekwentị dị?,no,train
+MKT-13,market,How much does a litre of kerosene cost?,Ego ole ka otu lita mmanụ ọkụ na-efu?,no,test
+MKT-14,market,When do farmers bring cassava to the market?,Olee mgbe ndị ọrụ ugbo na-ebute akpụ n'ahịa?,no,train
+MKT-15,market,How can I start selling at the market?,Kedu ka m ga-esi malite ire ihe n'ahịa?,no,train
+WEA-01,weather,Will it rain tomorrow?,Mmiri ọ ga-ezo echi?,no,train
+WEA-02,weather,When does the rainy season start?,Olee mgbe udu mmiri na-amalite?,no,test
+WEA-03,weather,How hot will it be this afternoon?,Ọkụ ga-ekpo ole n'ehihie a?,no,train
+WEA-04,weather,When does the harmattan begin?,Olee mgbe ụguru na-amalite?,no,train
+WEA-05,weather,Is there a flood warning for our area?,Enwere ịdọ aka na ntị gbasara iju mmiri maka mpaghara anyị?,no,train
+WEA-06,weather,Should I plant now or wait for more rain?,Ka m kụọ ugbu a ka m chere ka mmiri zokwuo?,no,train
+WEA-07,weather,Why is the dust so heavy this week?,Gịnị mere uzuzu ji dị ukwuu n'izu a?,no,train
+WEA-08,weather,How many days of rain are expected this month?,Ụbọchị ole ka a na-atụ anya na mmiri ga-ezo n'ọnwa a?,no,test
+WEA-09,weather,Is it safe to travel during the storm?,Ọ dị mma ịga njem n'oge oke ifufe?,no,train
+WEA-10,weather,What is the weather forecast for Awka today?,Kedu amụma ihu igwe maka Ọka taa?,no,test
+WEA-11,weather,When will the rains stop this year?,Olee mgbe mmiri ga-akwụsị izo n'afọ a?,no,train
+WEA-12,weather,Is it going to be cold tonight?,Oyi ọ ga-atụ n'abalị a?,no,train
+WEA-13,weather,How do I protect my crops from heavy rain?,Kedu ka m ga-esi chebe ihe ọkụkụ m pụọ n'oke mmiri ozuzo?,no,train
+WEA-14,weather,Will there be strong wind today?,Ifufe siri ike ọ ga-efe taa?,no,train
+WEA-15,weather,Where can I find the seasonal weather forecast?,Ebee ka m ga-ahụ amụma ihu igwe nke oge a?,no,train
+TRN-01,transport,How much is a bus fare from Achina to Awka?,Ego ole ka ụgwọ ụgbọ ala si Achina gaa Ọka bụ?,no,train
+TRN-02,transport,What time does the first bus leave for Onitsha?,Kedu oge ụgbọ ala mbụ na-apụ gaa Ọnịcha?,no,test
+TRN-03,transport,Is the road to Ekwulobia passable after the rain?,Ụzọ na-aga Ekwulobia ọ dị mma mgbe mmiri zochara?,no,train
+TRN-04,transport,Where can I get a keke near the university?,Ebee ka m ga-enweta keke n'akụkụ mahadum?,no,train
+TRN-05,transport,How long does it take to drive to Enugu?,Ogologo oge ole ka ọ na-ewe iji ụgbọ ala gaa Enugu?,no,train
+TRN-06,transport,Is there a ban on motorcycles in Awka?,A machibidoro ọgba tum tum iwu n'Ọka?,no,train
+TRN-07,transport,Where is the nearest petrol station?,Olee ebe ọdụ mmanụ ụgbọ ala kacha nso dị?,no,train
+TRN-08,transport,How much does it cost to send a parcel to Lagos?,Ego ole ka ọ na-efu iziga ngwongwo Legọs?,no,test
+TRN-09,transport,Which park has buses going to Abuja?,Kedu ogige ụgbọ ala nwere ụgbọ na-aga Abuja?,no,train
+TRN-10,transport,Are there night buses to Port Harcourt?,Enwere ụgbọ ala abalị na-aga Port Harcourt?,no,test
+TRN-11,transport,How do I book a seat on an interstate bus?,Kedu ka m ga-esi debe oche n'ụgbọ ala na-aga steeti ọzọ?,no,train
+TRN-12,transport,Is the bridge on the Ekwulobia road open?,Akwa mmiri dị n'ụzọ Ekwulobia ọ meghere?,no,train
+TRN-13,transport,How much is a keke ride to the hospital?,Ego ole ka ịnya keke gaa ụlọ ọgwụ bụ?,no,train
+TRN-14,transport,Where can I renew my driver's licence?,Ebee ka m ga-emegharị akwụkwọ ikike ịnya ụgbọ ala m?,no,train
+TRN-15,transport,What should I do if the bus breaks down on the way?,Gịnị ka m ga-eme ma ụgbọ ala mebie n'ụzọ?,no,test
+SCH-01,school,When does the new school term start?,Olee mgbe oge akwụkwọ ọhụrụ na-amalite?,no,train
+SCH-02,school,How much are the school fees for JSS1?,Ego ole ka ụgwọ akwụkwọ maka JSS1 bụ?,no,test
+SCH-03,school,How do I register for WAEC?,Kedu ka m ga-esi deba aha maka WAEC?,no,train
+SCH-04,school,What documents do I need for school admission?,Akwụkwọ ndị ole ka m chọrọ maka nnabata n'ụlọ akwụkwọ?,no,train
+SCH-05,school,When will the JAMB results be released?,Olee mgbe a ga-ewepụta nsonaazụ JAMB?,no,train
+SCH-06,school,Is there a scholarship for students in Anambra?,Enwere onyinye agụmakwụkwọ maka ụmụ akwụkwọ n'Anambra?,no,test
+SCH-07,school,What time do primary schools close each day?,Kedu oge ụlọ akwụkwọ praịmarị na-emechi kwa ụbọchị?,no,test
+SCH-08,school,How can I help my child with reading at home?,Kedu ka m ga-esi nyere nwa m aka n'ịgụ akwụkwọ n'ụlọ?,no,train
+SCH-09,school,Where can I buy school uniforms?,Ebee ka m ga-azụta uwe ụlọ akwụkwọ?,no,train
+SCH-10,school,Does the school provide lunch for pupils?,Ụlọ akwụkwọ ọ na-enye ụmụaka nri ehihie?,no,train
+SCH-11,school,How do I apply to Peter University?,Kedu ka m ga-esi tinye akwụkwọ maka Mahadum Peter?,no,train
+SCH-12,school,When is the next parents' meeting?,Olee mgbe nzukọ ndị nne na nna ọzọ ga-adị?,no,train
+SCH-13,school,What subjects are needed to study nursing?,Isiokwu ndị ole ka a chọrọ iji gụọ ọrụ nọọsụ?,no,train
+SCH-14,school,Is the school closed because of the holiday?,E mechiri ụlọ akwụkwọ n'ihi ezumike?,no,train
+SCH-15,school,How can adults learn to read and write?,Kedu ka ndị okenye ga-esi mụta ịgụ na ide akwụkwọ?,no,test
+MKT-16,market,Can I get fresh fish at this market?,Enwere m ike ịzụta azụ ọhụrụ n'ahịa a?,no,train
+MKT-17,market,Which stall sells cooking oil?,Kedu ụlọ ahịa na-ere mmanụ esi nri?,no,train
+MKT-18,market,Can you weigh the beans for me?,Ị nwere ike ịtụụrụ m agwa n'ọ̀tụ̀tụ̀?,no,train
+MKT-19,market,Do you accept cashless payments?,Ị na-anabata ịkwụ ụgwọ n'enweghị ego akwụkwọ?,no,train
+WEA-16,weather,Will the sun come out later today?,Anwụ ọ ga-apụta ma oge na-aga taa?,no,train
+WEA-17,weather,How can I know when a thunderstorm is approaching?,Kedu ka m ga-esi mara na oke égbè eluigwe na-abịa?,no,train
+WEA-18,weather,Has the temperature dropped since yesterday?,Okpomọkụ ò belatala kemgbe ụnyaahụ?,no,train
+WEA-19,weather,Will the dry season affect the water supply?,Oge ọkọchị ò ga-emetụta inweta mmiri?,no,train
+TRN-16,transport,Can I get a taxi to the airport here?,Enwere m ike isi ebe a nweta tagzi gaa ọdụ ụgbọ elu?,no,train
+TRN-17,transport,Is there heavy traffic on the road to Nnewi?,Ụgbọala juru n'okporo ụzọ na-aga Nnewi?,no,train
+TRN-18,transport,Where can I repair a damaged tyre?,Ebee ka m nwere ike ịrụzi taya mebiri emebi?,no,train
+TRN-19,transport,Does this bus stop at the main junction?,Ụgbọ ala a ọ na-akwụsị n'okporo ụzọ nkwụsị ukwu?,no,train
+SCH-16,school,How many subjects do students offer in SS2?,Isiokwu ole ka ụmụ akwụkwọ na-amụ na SS2?,no,train
+SCH-17,school,Where can I get the school examination timetable?,Ebee ka m ga-enweta usoro oge ule ụlọ akwụkwọ?,no,train
+SCH-18,school,What time does the school library close?,Kedu oge ọbá akwụkwọ ụlọ akwụkwọ na-emechi?,no,train
