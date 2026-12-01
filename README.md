@@ -56,7 +56,7 @@ Across the week, six mixed teams each build a **bilingual community knowledge as
 
 ## Programme
 
-All times are West Africa Time (WAT, UTC+1). Each day runs from 10:00 to 16:00, with a snack break and a one-hour lunch. Dr Ignatius Ezeani leads every lab, with Prof Paul Rayson, Dr John Vidler and local teaching assistants as mentors.
+Venue: Law Faculty Auditorium, Peter University, Achina-Onneh. All times are West Africa Time (WAT, UTC+1). Each day runs from 10:00 to 16:00, with a snack break and a one-hour lunch. Dr Ignatius Ezeani leads every lab, with Prof Paul Rayson, Dr John Vidler and local teaching assistants as mentors.
 
 ### Day 1 · Monday 30 November 2026 · Gather
 
@@ -74,7 +74,7 @@ All times are West Africa Time (WAT, UTC+1). Each day runs from 10:00 to 16:00, 
 
 | Time | Session | Lead |
 | --- | --- | --- |
-| 10:00 to 10:40 | **Anchor talk:** How computers find meaning in text | Prof Paul Rayson |
+| 10:00 to 10:40 | **Anchor talk (remote):** How computers find meaning in text | Prof Paul Rayson |
 | 10:40 to 12:10 | **Lab 2A:** Teaching a computer to sort text | Dr Ezeani |
 | 12:30 to 13:00 | **Invited talk (remote):** Beyond literal translation: context, pragmatic understanding and effective Igbo–English AI communication | Dr Ebuka Igwebuike, SOAS University of London |
 | 14:00 to 15:30 | **Lab 2B, project step 2 (Understand):** write swap questions for another group, then build the question router | Dr Ezeani; all mentors |
@@ -84,9 +84,9 @@ All times are West Africa Time (WAT, UTC+1). Each day runs from 10:00 to 16:00, 
 
 | Time | Session | Lead |
 | --- | --- | --- |
-| 10:00 to 10:40 | **Anchor talk:** Language AI for low-resource languages | Dr Tharindu Ranasinghe, Lancaster University |
+| 10:00 to 10:40 | **Anchor talk (remote):** Language AI for low-resource languages | Dr Tharindu Ranasinghe, Lancaster University |
 | 10:40 to 12:10 | **Lab 3A:** Finding names, places, dates and numbers | Dr Ezeani |
-| 12:30 to 13:00 | **Partner talk:** Building AI that speaks our language: lessons from making Mansa AI work for African communities | John Emeka Eze, African Languages Lab |
+| 12:30 to 13:00 | **Partner talk (remote):** Building AI that speaks our language: lessons from making Mansa AI work for African communities | John Emeka Eze, African Languages Lab |
 | 14:00 to 15:30 | **Lab 3B, project step 3 (Extract):** glossary and fact cards, with an Igbo language clinic | Dr Ezeani; all mentors |
 | 15:30 to 16:00 | Checkpoint 3 | Dr Ezeani; Prof Rayson |
 
@@ -94,7 +94,7 @@ All times are West Africa Time (WAT, UTC+1). Each day runs from 10:00 to 16:00, 
 
 | Time | Session | Lead |
 | --- | --- | --- |
-| 10:00 to 10:40 | **Anchor talk:** Evaluating language models in Yoruba, Igbo and Hausa: lessons from IrokoBench | Inioluwa Atanda |
+| 10:00 to 10:40 | **Anchor talk (remote):** Evaluating language models in Yoruba, Igbo and Hausa: lessons from IrokoBench | Inioluwa Atanda |
 | 10:40 to 12:10 | **Lab 4A:** Search, prompting and retrieval, including AI that works where the internet does not | Dr Ezeani; Dr Vidler |
 | 12:30 to 13:00 | **Project clinic:** prepare your assistant's safety words and "not sure" message | Dr Ezeani; all mentors |
 | 14:00 to 15:30 | **Lab 4B, project step 4 (Answer):** assemble the assistant | Dr Ezeani; all mentors |
