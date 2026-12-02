@@ -1,0 +1,201 @@
+sentence_id,text,entities
+NER-001,Nwoke ahụ aha ya bụ Maazị Buhari Musa bụkwà onye a kpụgharịrị n'ụlọikpe Majie dị n'Ado-Ekiti maka ya bụ ohi ọkà o zuru.,Buhari Musa|PER; n'Ado-Ekiti|LOC
+NER-002,Maazị Donald Trump ga-abụ onye isi ala mba Amerịka nke iri anọ n'ise ka o nwetachara nturu ugo A tụghị anya ya nke o jiri merie ori aku Hillary Clinton.,Donald Trump|PER; Amerịka|LOC; Hillary Clinton|PER
+NER-003,ụka n'Ọka bụ isi obodo steeti ahụ.,n'Ọka|LOC
+NER-004,"A malitena idebanye aha ndị ntorobịa sitere n'okpuru ọchịchị iri abụọ na otu nke steeti Anambra bụ ndị enweghị ọrụ, n'akwụkwọ.",Anambra|LOC
+NER-005,"N'ogbe ebe ndị Rịpọblịkan zutere na Boston maka ịmata otu okwe siri gba, anya mmiri na-esi ebe niile.",Rịpọblịkan|ORG; Boston|LOC
+NER-006,Mmadụ iri na anọ bụ ndị ọrụ ugbo nọrọ na nsonso a wee zùte ọnwụ mberede ha site n'aka ndị òtù agha isi ekwe ọnwụ bụ Boko Haram.,Boko Haram|ORG
+NER-007,"Kemgbe ahụ ka ha na-agba Obama mgba n """""""" ụdị dị iche iche.",Obama|PER
+NER-008,"Mgbe ndị Demokrat chọpụtara nke a, ha malitere ime nnyocha nke ha nwere ike iji chụtuo Trump n'ọkwa ọchịchị.",Demokrat|ORG; Trump|PER
+NER-009,"Mmemme ịchọ mma ahọ bụ nke Gọvanọ Obianọ mere na be ya dị n'Aguleri, n'okpuru ọchịchị 'Anambra East', ma bụrụkwa nke ọ bụ ya na nwunye ya bụ Oriakụ Ebelechukwu Obianọ jikọrọ aka wee mee.",Obianọ|PER; n'Aguleri|LOC; 'Anambra East'|LOC; Ebelechukwu Obianọ|PER
+NER-010,"Ka ọ dị taa, atụmatụ mmiri ahụ bụkwazị nke nwere ikike ikesàrà obodo iri na anọ dị n'okpuru ọchịchị ahụ mmiri ọñụñụ, nke gụnyere Ekwulobia, Igboukwu, Uga, Isuofia na obodo ndị ọzọ.",taa|DATE; Ekwulobia|LOC; Igboukwu|LOC; Uga|LOC; Isuofia|LOC
+NER-011,"Otu nwaanyị, aha ya bụ Elizabeth Okafor, zara ajụjụ ole na ole ma nyekwa ndụmọdụ gbasara otu a ga-esi gbochie ndị ntorobia ka ndị ndọrọndọrọ ọchịchị ghara iji ha na-eme tigbuo zogbuo.",Elizabeth Okafor|PER
+NER-012,"A mụkwara Johnson Ụmụnakwe Agụiyi-Ironsi n """""""" ụbọchị nke atọ, n """""""" ọnwa March n'afọ 1924.","Johnson Ụmụnakwe Agụiyi-Ironsi|PER; ụbọchị nke atọ , n """""""" ọnwa March n'afọ 1924|DATE"
+NER-013,"Mana onye na-anyà ụgbọala ahụ, bụ Maazị Suleiman Abdulkareem gbàra ìzù ọjọọ, ya na mmadụ ise ndị ọzọ; ha wee tinye ngwaahịa ahụ na nnukwu ụgbọala abụọ ọzọ nwere akàrà ABH389XA nah UGH434XR.",Suleiman Abdulkareem|PER
+NER-014,"Mazi Onyekachukwu Offor, onye rụrụ ogige ahụ kwuru na ọ bụ maka ime ka aha nwanne ha nwoke bụ Fr Anicetus Offor, onye nke nwụrụ afọ iri na atọ gara aga dị ọkpụtọrọkpụ.",Onyekachukwu Offor|PER; Anicetus Offor|PER; afọ iri na atọ gara aga|DATE
+NER-015,"Toni Kroos, amaghị ihe ọ na-eme n'abalị ahụ niile, ka a natara bọọlụ site na ịtụ bọọlụ ebe Dusan Tadic gbara ọsọ n'aka nri.",Toni Kroos|PER; n'abalị|DATE; Dusan Tadic|PER
+NER-016,"Òkù a bụ nke a kpọrọ site n'ọnụ onyeisioche òtù ahụ n'ime steeti Anambra, bụ Maazị Basil Ejidike, n'okwu ọ gwara ndị nta akụkọ n'Ọka (Awka) bụ isi obodo steeti ahụ.",Anambra|LOC; Basil Ejidike|PER; n'Ọka|LOC; Awka|LOC
+NER-017,"Naijiria bụzi ndị mbụ ugbua n'otu L site na akara atọ dịka mba Sierra Leone na Lesotho gbara onwe ha otu ọkpụ, otu ọkpụ na Freetown.",Naijiria|LOC; Sierra Leone|LOC; Lesotho|LOC; Freetown|LOC
+NER-018,"NGO pụtara ihe site na nguzobe nke Unietd Nations Organization n """""""" afọ 1945.",NGO|ORG; Unietd Nations Organization|ORG; afọ 1945|DATE
+NER-019,"Dịka akọkụ siri kọọ, ya bụ nwoke mere ihe ahụ, bụ Maazị Pannalal gbàrà ahọ iri anọ na atọ.",Pannalal|PER
+NER-020,"Kọmishọna na-ahụ maka ahụike na steeti ahụ, bụ Dọkịta Vincent Okpala, na ụfọdụ ndị ọzọ selitere isi na ngalaba ahụike na steeti ahụ sònyèrè na mmemme ahụ.",Vincent Okpala|PER
+NER-021,"Mgbe mbụ ka Amerịka sị na osimiri chere ha azụ, na ọ dịghị onye ga akpatụ ha aka.",Amerịka|LOC
+NER-022,"Ụlọọrụ ahụ kwuru n'Abuja na mmadụ puku iri na ise, narị asatọ na iri abụọ na abụọ tinyere akwụkwọ maka ịgụ M.",n'Abuja|LOC
+NER-023,"Ironsi n'aka nke ya, enyekwughị aka n'okwu a, maka ndị niile tinyere aka na-igbu ndị ahụ enweghị ntaramahụhụ o nyere ha.",Ironsi|PER
+NER-024,"Ndị uweojii na mpaghara Itanla, dị n'Ado-Ekiti steeti nke steeti Ekiti nọrọ na nsonso a wee nwụchie otu nwoke gbara ahọ iri asatọ na isii maka izu ohi ọkà.",Itanla|LOC; n'Ado-Ekiti|LOC; Ekiti|LOC
+NER-025,"Onye isi ndị otu agha iyi egwu ahụ a ma ama n """""""" ụwa niile dịka ISIS anwụọna.",ISIS|ORG
+NER-026,"O kwuru na ụbara ala steeti Anambra ebughị ibu nke otu ahụ, tinyekwuziere na mbize dị n """""""" ọtụtụ ebe dị iche iche emekwuola ya ka ọ kawanye njọ,",Anambra|LOC
+NER-027,Jonathan azaghị ajụjụ a ọfụma.,Jonathan|PER
+NER-028,"Usoro nzikọrịta ozi ọgbara ọhụrụ """""""" Social Media """""""" bụzi egwu e ji n """""""" ụwa nille taa.",taa|DATE
+NER-029,"John Ogu, Etebo Oghenakaro, Francis Uzoho, Victor Osimhen na Henry Onyekuru awụchiela na-ebe nchere iji sonyere na nkwadebe nke taa.",John Ogu|PER; Etebo Oghenakaro|PER; Francis Uzoho|PER; Victor Osimhen|PER; Henry Onyekuru|PER; taa|DATE
+NER-030,Nwoke ahụ ji ụmụ ise ka a kọwara na ọ hapụrụ nwunye ya n'ihe dịka elekere iri na abụọ nke etiti abali n'ihi na ọ sị na ya chọrọ iga mposi.,elekere iri na abụọ nke etiti abali|DATE
+NER-031,"Nke a mere ka o mechara mkpụrụ abalị abụọ osote ya, bụ Joe Biden, gwara ndị nta akụkọ na ya na onwe ya kwenyere n'otu ihe ahụ.",abalị abụọ|DATE; Joe Biden|PER
+NER-032,"Ha sị na n'ụbọchị ahụ, nke ga-abụ ụbọchị ụka, na ndị otu ha karịrị puku ise n'ọnụ ọgụgụ ga-eme mkpamkpa dị egwu, gbagwosie ihe ma mechisiekwa ọtụtụ ebe na mpaghara ahụ.",ụbọchị ụka|DATE
+NER-033,Ọ bụ ihe anya-mmiri mgbe ndị Zambia mechara sata otu ọkpụ ahụ oge bọọlụ na-akwado ịbịa n'isi njedebe.,Zambia|LOC
+NER-034,""""""""" Gọọmenti mba Kanada anaghị atụ anya izika ndị agha na Mali... Ihe dị mkpa bụ na Kanada na-eziga akara ngwa na ihe e ji enyere ndụ aka na mpaghara ahụ """"""""",Kanada|LOC; Mali|LOC; Kanada|LOC
+NER-035,Ndị agha Amerịka mechara buru ọgụ jekwuru Baghdadi n'ebe ahụ o jiri mere ebe nzuzo.,Amerịka|LOC; Baghdadi|PER
+NER-036,"Mounkaila Halidou kwuru sị: """""""" Ọkụ ahụ malitere site na geeti ụlọakwụkwọ.",Mounkaila Halidou|PER
+NER-037,Rev. Ephraim Okechukwu Ikeakọ kpọrọ òkù a n'okwuchukwu ya na mmemme nakwà òfùfè nrò ịtọ okwute ntọala ụlọ ụka 'St.,Ephraim Okechukwu Ikeakọ|PER
+NER-038,Mmemme ikesà akụrụngwa a bụ nke a na-eme n'okpuru ọchịchị ime obodo dị iche iche na steeti ahụ ma bụrụkwa nke a màlitèrè n'okpuru ọchịchị ime obodo Anaọcha na Dunukọfịa.,Anaọcha|LOC; Dunukọfịa|LOC
+NER-039,"Kim Jong-un kwuru ho ha na ya agaghị akwụsị atụmatụ nuklịa ya kpam kpam, mana ndị Amerịka aghọtaghị ebe Nọt Korịa gbadoro ụkwụ.",Kim Jong-un|PER; Amerịka|LOC; Nọt Korịa|LOC
+NER-040,Anya ịkpeazụ igwe nnyocha njem ụgbọ-elu hụrụ MH370 bụ mgbe MH370 na-efe na mpaghara oshumiri ndịda Chaịna.,Chaịna|LOC
+NER-041,Ọ dị ọtụtụ NGO na mba uwa niile.,NGO|ORG
+NER-042,"N'ikpeazu, nwatakịrị tuuru ugo bụ Otti Obed Osinachi.",Otti Obed Osinachi|PER
+NER-043,"Ha kèlère Agbasiere bụ onye haziri asọmpi ahụ, ma kpọkuo ya ka o jisie ike, maka na nke ahụ ga-amịta ezi mkpụrụ n'ọtụtụ ụzọ dị iche iche.",Agbasiere|PER
+NER-044,Papadopoulos mechara kwete na ịkpe mara ya.,Papadopoulos|PER
+NER-045,"OTU nwata nwoke gbara afọ iri agwala ụlọikpe """""""" Mapo Customary Court, """""""" Ibadan, na nne ya nyere ya nsị ka o tinyere nna ya na nri na mmiri o ji asa ahụ.",Mapo Customary Court|ORG; Ibadan|LOC
+NER-046,Gọọmenti steeti Anambra amalitekwala ịgawanye n'ihu ịkụtusi ihe dị iche iche iwu akwadoghị ndị mmadụ rụnyere n'ala ya na mpaghara ebe dị iche iche na steeti ahụ.,Anambra|LOC
+NER-047,"Ndị uwe ojii gburu otu n'ime ụmụ nne n'abọ ahụ, nke obere, Dzhokhar Tsarnaev, jiri ụgbọ ala ahụ ha zuru n'oshi gbanarị ndị uwe ojii.",Dzhokhar Tsarnaev|PER
+NER-048,Anyị ga-echeta na ọ bụ n'ime izuụka ole na ole gara aga ka ndị obodo a mere mmemme Ịkpọ Ji Enugwu-Ukwu bụkwa otu oke mmemme ọzọ e jiri mara obodo ahụ.,Enugwu-Ukwu|LOC
+NER-049,"N'izu ụka gara aga, Amerịka matara ebe Baghdadi zoro na Sirịa site n'ọnụ Mohammed Ali Sajet, otu n'ime ndị na-eso ụzọ Baghdadi, bụ onye e jidere na mba Ịrak n """""""" ọnwa gara aga.",N'izu ụka gara aga|DATE; Amerịka|LOC; Baghdadi|PER; Sirịa|LOC; Mohammed Ali Sajet|PER; Baghdadi|PER; Ịrak|LOC; ọnwa gara aga|DATE
+NER-050,"Basirat Musa n'ime ụgbọala 'Honda Accord' ya nwere akàrà JJ 707 BL wee bịa Ilorin ibunye onye ahịa ya ọgwụ ike ahụ, tupu e wee nwụchie ya.",Basirat Musa|PER; Ilorin|LOC
+NER-051,"Ka ọ na-ekele minịsta na-ahụ maka egwuregwu n'ala anyị, Maazị Adamu fọkwàrà ekele n'ụkpa wee bunye Gọvanọ Obianọ maka ezi nkwàdo ya nyégárá ndị uwe ojii kemgbe ọ barata n'ọkwa ọchịchị.",Adamu|PER; Obianọ|PER
+NER-052,Ikpe mara Stacey Joy Bourdeaux maka igbu otu nwa ya nwoke.,Stacey Joy Bourdeaux|PER
+NER-053,Ya bụ akwụkwọ ndekọta bụ nke depụtasịrị aha mmadụ niile e nyere ọzụzụ n'asụsụ mmegharịahụ (sign language) na steeti Anambra nà ihe ndị ọzọ dị mkpa banyere ya bụ asụsụ na ndị na-akọwa ya.,Anambra|LOC
+NER-054,Kwame Quee na-agba bọọlụ na mba Iceland nyere goolu ndị Sierra Leone n'amaegwuregwu mmadụ anọghị na nkeji iri isii na iteghete.,Kwame Quee|PER; Iceland|LOC; Sierra Leone|LOC; nkeji iri isii na iteghete|DATE
+NER-055,"Mgbe ha mere ntụli aka nke okwuru ụlọ, ha họpụtara Mitt Romney, aka chiburu Steeti Massachussets, onye ha chere na ọ ga-emeri Obama na ntụli aka ozuru ọha.",Mitt Romney|PER; Massachussets|LOC; Obama|PER
+NER-056,"Ọ kọwara nwaokorobịa ahụ bụ Dọkịta Omenụgha dịka onye nne na nna ya zụrụ nke ọma, zụlite ya n'egwu Chineke, ma kụnyekwa ezi mkpụrụ n'ime ya, bụkwazị nke o gosipụtagoro site n'ezi ọrụ.",Omenụgha|PER
+NER-057,"Ndị bụ ọka ikpe n'asọmpi ahụ nke ahọ a gụnyèrè Maazị Chinedum Ọfọmata, Oriakụ Evelyn Igbokwe, na Oriakụ Chinyere Nwaụda.",Chinedum Ọfọmata|PER; Evelyn Igbokwe|PER; Chinyere Nwaụda|PER
+NER-058,"Dịka ọ gara n'ihu kọwaa, DSP Tochukwu mere ka ndị omekoome a ka e kwuru na ha ejirila ọnụ ha sàá asịsà na ha bụ ndị òtù nzuzo, ma bụrụkwa ndị gbagburu mmadụ abụọ ahụ.",Tochukwu|PER
+NER-059,"Aka ndị uweojii steeti Anambra anwụchiela mmadụ isii maka ikonùkọ, zuo ma reghaa ngwaahịa aluminum ingot gburu ego karịrị nde naịra iri, bụ nke a kwajubere n'otu nukwu ụgbọala e ji ebu ibu.",Anambra|LOC
+NER-060,"Òtù ahụ nọkwara na mmemme ahụ ụbọchị ahụ wee nye isi ọchịchị òtù ahụ jikọtara ụmụakwụkwọ mahadum ahụ, bụ SUG onyinye ego, iji kpọnyekwuo aka n'ihe erimeri ahụ e kesààrà ha.",SUG|ORG
+NER-061,"Maazị Stephen Mbieri bụ onyeisi ógbè Isiolu dị n'obodo ahụ tinyekwara olu wee kelee ndị ahụ bunyere ha erimeri ahụ, ma kwe nkwà na a ga-ekesa ya etu o siri kwesi",Stephen Mbieri|PER; Isiolu|LOC
+NER-062,"Ha ga-aga n'ihu n """""""" ịkpọ oku referendum ahụ ha na-akpọ ka Katalonịa si na Spen kewara, wụrụ mba nke aka ya, ma nọkwara onwe ya.",Katalonịa|LOC; Spen|LOC
+NER-063,"Na ndụ ha, a mụrụ Nzeọgwụ na Kaduna.",Nzeọgwụ|PER; Kaduna|LOC
+NER-064,"Ụlọ Omeiwu Sinati nọrọ ụbọchị Tuzdee rịọ Ngalaba Gọọmenti Etiti Njem Ụgbọelu dị n'aka na ụlọọrụ ndị ọzọ nkea metụrụ ka ha kwalite ọdụ ụgbọelu Ibadan, Alakia n'ogo mba ụwa ga-enwe akarọngwa ọgba ọhụrụ.",ụbọchị Tuzdee|DATE; ọdụ ụgbọelu Ibadan|ORG; Alakia|LOC
+NER-065,"Aha mmadụ asaa ahụ nwụrụ n'ime mberede ụgbọelu ahụ bụ Haruna Gadzama, Henry Piyo, Micheal Okpara, Bassey Etim, Olasunkanmi Olawunmi, Ugochukwu Oluka, na Adewale Johnson.",Haruna Gadzama|PER; Henry Piyo|PER; Micheal Okpara|PER; Bassey Etim|PER; Olasunkanmi Olawunmi|PER; Ugochukwu Oluka|PER; Adewale Johnson|PER
+NER-066,"Ọdịghị ndị a hụrụ n """""""" ụlọ ezumezu Nodu Okpuno na St Gabriel's Parish Okpuno bụ ebe e kwesịrị ịnọ tụọ akwụkwọ.",Nodu Okpuno|LOC; St Gabriel's Parish Okpuno|LOC
+NER-067,"Nkwenye ya na ndị soja ndị ọzọ nwere na ndị ọchịchị nkịtị na-aghasa Naịjirịa, butere ndị armị ị weghara ọchịchị n'ike.",Naịjirịa|LOC
+NER-068,"Na nzaghachi ya n'aha onye chọpụtara ma bụrụkwa onyeisi CAFE, bụ nwunye aka na-achị steeti Anambra, bụ Dọịka Ebelechukwu Obianọ, Kọmishọna Ọkapala kèlère ndị ahụ maka ọmarịcha onyinye ahụ.",CAFE|ORG; Anambra|LOC; Ebelechukwu Obianọ|PER; Ọkapala|PER
+NER-069,Ụfọdụ ndị Rịpọblikan na-agọrọ Trump ọnụ ya.,Rịpọblikan|ORG; Trump|PER
+NER-070,"Ọ kpọtụrụ akpọtụ ma zụọ azụọ na nsonso a dịka Dọkịta Nelson Omenụgha gbapuuru ndị obodo ya mmiri ọñụñụ, ma tinyesikwara ha ọkụ okporoụzọ ji ike si n'anyanwụ were arụ ọrụ.",Nelson Omenụgha|PER
+NER-071,"Isiokwu mmemme ụbọchị ebe aa na-aga mposi nke ahọ a bụ """""""" Leaving No One Behind """""""" nke pụtara, ma a tụgharị ya, """""""" N'agbahàpụghị Onye Ọbụla. """"""""",ahọ a|DATE
+NER-072,"O kwuru na gọọmenti na-amà amụmà ịkpọchikọ mpaghara ahụ iji gbochie ndị mmadụ ịbànyègasịzị na ya, ma kwuo na e mebụọla ụdị ihe ahụ na mpaghara Toll Gate Ogbunike ugboro anọ esepughị aka.",Toll Gate Ogbunike|LOC
+NER-073,"N'okwu nke ya, Chiifu Benjamin Chukwunenye Chiugo kọwara na akọrọngwa kọmputa ahụ ha butere bụ otu n'ime mbọ ha na-agba iji hụ na ha na-eleru anya n """""""" ụlọ.",Benjamin Chukwunenye Chiugo|PER
+NER-074,"Akụkọ kọrọ na ọdachi ahụ dapụtara ụbọchị ụka, malite oge o jiri ọkara gaa elekere anọ nke mgbede, wee ruo n'ihe dị ka elekere isii nke mgbede ahụ.","ụbọchị ụka|DATE; ọkara gaa elekere anọ nke mgbede , wee ruo n'ihe dị ka elekere isii nke mgbede ahụ|DATE"
+NER-075,"Gọọmenti ọchịchị steeti Anambra ekwupụtala ezi njikere ya ibuso ọrịa ịba ọchananya agha na steeti ahụ, na ịchụ ya ọsọ ụkwụ erughị ala n'ime steeti ahụ.",Anambra|LOC
+NER-076,"Onye na-elekwata otu egwuregwu bọọlụ ụkwụ Golden Eaglets nke ala Naịjiria, bụ Emmanuel Amunike, ekwuputego njikere ọ dị maka ịhazigharị otu ahụ.",Golden Eaglets|ORG; Naịjiria|LOC; Emmanuel Amunike|PER
+NER-077,"Biko nna anyị, kedụ mgbe ụnụ ga-ebido BBC Igbo? """"""""",BBC|ORG
+NER-078,"Kaosiladị, ọ gwakwazịrị ụlọikpe ka a kàgharịa ya bụ ikpe mgbe ọzọ, ka o wee nwee ike ịkpọta ndị akaebe ya, bụ ndị ga-agbakwa àmà na Buhari zuru ohi ọka ahụ n'ezie.",Buhari|PER
+NER-079,"Na mmemme ahụ, Onyeisi Ọhaneze Ndị Igbo, Nna Nwodo, kwuru na alaeze Eri emela ụmụ Igbo eze site na mmemme ahụ.",Ọhaneze Ndị Igbo|ORG; Nna Nwodo|PER; Eri|PER
+NER-080,Kama ndị Ipob gwara ndị Ohaneze ka ha gwa ndị gọvanọ steetị ọwụwa anyanwụ ka ha gbaa mbọ wepụ mmachi amachiri ndị Ipob dịka ndị otu oyi egwu.,Ipob|ORG; Ipob|ORG
+NER-081,"Ọ kọwara ọbịabịa eze ọdịnala, Ooni nke Ife, dịka ezi mmekọrịta ga-eweta udo nke gafere Niger site n'akụkụ ọdịnala.",Niger|LOC
+NER-082,Ndi mmadu tinyere otu di iche iche ji ohere ahu kelee Fr Nkeanyimuo. A nọkwa na mmemme ahu nabata ụkọchukwu bịara ọhụrụ bu Fr Maximus Muojeke.,Nkeanyimuo|PER; Maximus Muojeke|PER
+NER-083,"Ebe ahụ ka ọ gbaara ndị Birmingham City, yana ndị Portmouth.",Birmingham City|ORG; Portmouth|ORG
+NER-084,"Ọkọchị gwara ndị na-akpara ala nna ya ka ha jisie ike, mana ọ bụ mgbe nwanne ya nwoke bụ udummiri batara, o were aka ya kwuo ebe ókè ala siri dị.",Ọkọchị|DATE; udummiri|DATE
+NER-085,Puku kwuru puku ndị mmadụ pụtara n'okporo ụzọ na steeti dị iche iche na-eme ngagharị iwe gbasara mmeri Donald Trump nwetere na ntụli aka elu nhọpụta onye isi ala mba Amerịka.,Donald Trump|PER; Amerịka|LOC
+NER-086,"Nke a bụ nke e mere ka ụwa mara site n'ọnụ onye na-ahụ maka mmekọrịta ọhaneze na ndị uweojii na steeti Ogun, bụ DSP Abimbola Oyeyemi n'okwu ọ gwara ndị ntaakụkọ.",Ogun|LOC; Abimbola Oyeyemi|PER
+NER-087,"Kemgbe Mọndee ahụ, ndị uwe ojii na ndị FBI na-agbakeri ala na-achọ onye nyụrụ ụdịrị nsị a n'igbudu ahịa.",Mọndee|DATE; FBI|ORG
+NER-088,"Akụkọ kọrọ na ya bụ nwoke wụrụ aja ngwuru wee mabata n'ogige isi ụlọọrụ NSCDC dị n'Awka, nke mezịrị e jiri nwụchie ya.",NSCDC|ORG; n'Awka|LOC
+NER-089,"Ya bụ nwaanyị àjàdụ, onye di ya nwụrụ n'ahọ 2011, kọrọ etu ọnọdụ siri dịrị ya n'oge mbụ ụlọ ha ahụ dakpọsịrị.",n'ahọ 2011|DATE
+NER-090,"Ụfọdụ ndị ọzọ kwuru okwu na mmemme ahụ gụnyèrè odeakwụkwọ ndị òtù YESS, bụ Maazị Emmanuel Nwankwo; ótù nnukwu onye ọrụ ahụike bi na mba UK, bụ Dọkịta Charles Ojukwu, tinyere ụfọdụ ndị ọzọ.",YESS|ORG; Emmanuel Nwankwo|PER; UK|LOC; Charles Ojukwu|PER
+NER-091,M wee jụọ ya kedụ oge ha ga-ebido BBC Igbo.,BBC|ORG
+NER-092,Ọ bụ kemgbe Febụwarị afọ 2000 ka a malitere nke a iji kwalite asụsụ na omenala ndị na ihe ndị ọzọ so ya n'azụ.,Febụwarị afọ 2000|DATE
+NER-093,Ya bụ ụlọọrụ na-ewu èwù n'ihe gbasaara ime njem okporoụzọ nọrọ na nso nso a wee nyefee ya bụ ego nkwado n'aka gọọmenti steeti ahụ n'obi gọọmenti dị n'Awka.,n'Awka|LOC
+NER-094,Joseph Hospital' dị n'Adazi Nnukwu maka ileru ha anya na ilekọta ha.,Joseph Hospital'|ORG; n'Adazi Nnukwu|LOC
+NER-095,"Dịka o kwere na nkwà, gọọmenti steeti Anambra akụtùóla ụlọ ahụ tigburu ótù nwata nwaanyị nọ n'agbata ahọ asatọ mgbe gara aga na mpaghara Modebe Avenue dị n'Ọnịtsha.",Anambra|LOC; n'Ọnịtsha|LOC
+NER-096,"Ndị Uweojii nke Steeti ahụ kwuru na ọ bụ ezie nke sitere n'ọnụ òkwú okwu ha, Ebere Amaraizu.",Ebere Amaraizu|PER
+NER-097,"Uzodinma azọghị ọkwa gọvanọ.. """"""""",Uzodinma|PER
+NER-098,Ka nke a na-eme ka Eze obodo Nguji Ojiegbe bụ Innocent Igbeagụ kagburu ya bụ ọgụ dị n'etiti obodo abụọ a ma kelee ngalaba na-agba mbọ ihu na ewetara udo n'etiti ha.,Nguji Ojiegbe|LOC; Innocent Igbeagụ|PER
+NER-099,"Ọ gụrụ na mahadum Nnamdị Azikiwe dị n'Awka, bụ ebe o mere maka ihe ọmụmụ nhazi ọhanaeze bụ 'Public Administration' n'olu bekee.",mahadum Nnamdị Azikiwe|ORG; n'Awka|LOC
+NER-100,O kelekwara onye isi ọba akwụkwọ ahụ bụ Nkechi Udenze maka mbọ ya.,Nkechi Udenze|PER
+NER-101,"Initiative, CAFE', ma bụrụkwa nke e mere n'ogìgè ụlọikwuu ebe ahụ ndị iju mmiri chụpụrụ be ha nọ, ma n'okpuru ọchịchị Ọgbaru ma na 'Onitsha North'",CAFE'|ORG; Ọgbaru|LOC; 'Onitsha North'|LOC
+NER-102,"Nwaada Tsai Ing-wen, onye zọrọọkwa n'okpuru otu Democratic Progressive Party nwetere mmeri kpụọkụ n """""""" ọnụ na ntụli aka e mere n """""""" ọnwa JenuwarJanuarị.",Tsai Ing-wen|PER; Democratic Progressive Party|ORG
+NER-103,"Nnyocha ahụ a na-eme ugbu a nwere ike ime ka a chụtuo Trump n """""""" ọkwa.",Trump|PER
+NER-104,A kụrụ Rogers ọkpọ n'imi.,Rogers|PER
+NER-105,"Dịka Maazị Mohammed siri kwuo, ndị uweojii banyere ọrụ ozigbo iji nwụchikọọ ndị kpara arụ ahụ.",Mohammed|PER
+NER-106,O mere nke ahụ n'Ogbe-Ogume nke di n'okpuru ọchịchị Ndokwa West na Steeti Delta.,Ogume|LOC; Ndokwa West|LOC; Delta|LOC
+NER-107,"Atụmatụ ikesà mkpụrụ akụmakụ a bụ nke Gọvanọ Obianọ na-eme kwà ahọ ọbụla, ma bụrụkwa nke mịtagoro ọtụtụ ezi mkpụrụ dị iche iche na ngalaba ọrụ ugbo steeti ahụ na mmepụta erimeri.",Obianọ|PER
+NER-108,Kwụsị mmegbu a a na-emegbu ụmụnwaanyị ajadụ taa.,taa|DATE
+NER-109,Ozi anyị nwetere n'aka ndị CBC na-akọwa n'otu nwanyị onye Calgary ga-aga nga mkpụrụ afọ iri na atọ.,CBC|ORG; Calgary|LOC
+NER-110,Chiheb bi na Montreal ebe onye ogbo ya bu Raed bi na Toronto.,Chiheb|PER; Montreal|LOC; Raed|PER; Toronto|LOC
+NER-111,"Nke a bụ nke a gbara n'anwụ site n'aka onye na-ahụ maka mgbasaozi ụlọọrụ NDEA n'Abuja, bụ Maazị Femi Babafemi, site n'ozi ọ kụpụụrụ ndị ntaakụkọ ụbọchị Tuzdee.",NDEA|ORG; n'Abuja|LOC; Femi Babafemi|PER; ụbọchị Tuzdee|DATE
+NER-112,"Oke ihe ọdachi dapụtara ụbọchị Tuzdee, dịka mmadụ abụọ nwụrụ ọnwụ mberede, n'ihi ihe mbigbo bigboro n'otu ụlọ nkwariakụ dị n'Abeokuta, bụ isi obodo steeti Ogun.",ụbọchị Tuzdee|DATE; n'Abeokuta|LOC; Ogun|LOC
+NER-113,"Na ntụnye nke ya n'ịkwado agha ahụ a na-ebu megide ọrịa nje coronavirus, ụlọọrụ Chisco, bụ 'Chisco Group of Companies' enyela gọọmenti steeti Anambra onyinye ego dị nde naịra iri.",Chisco|ORG; 'Chisco Group of Companies'|ORG; Anambra|LOC
+NER-114,"Mmemme ụwa mgbede ahụ bụ nke a chịkọbara site n'aka Ọkammụta Peter Umeadị, bụ ọkaikpe steeti Anambra n'oge mbụ, ma bụrụkwa nke were ọnọdụ na be ya dị n'Agụ Ukwu Nri, n'okpuru ọchịchị ime obodo Anaọcha.",Peter Umeadị|PER; Anambra|LOC; n'Agụ Ukwu Nri|LOC; Anaọcha|LOC
+NER-115,"John's Anglican Church' dị n'obodo Eziowelle, n'okpuru ọchịchị ime obodo 'Idemili North' nke steeti Anambra.",John's Anglican Church'|ORG; Eziowelle|LOC; 'Idemili North'|LOC; Anambra|LOC
+NER-116,Ndị uwe ojii chọjuru ya afọ na mpaghara Boston.,Boston|LOC
+NER-117,"Maazị Mọhammed kwuru na nnyocha miri èmì ka na-aga n'ihu banyere ndị ahụ na ihe ha mere, dịka onyeisi ndị uweojii na steeti ahụ bụ Maazị John Abang siri nye ntụziaka.",Mọhammed|PER; John Abang|PER
+NER-118,"Anyammiri gara na nsonso a dịka ọkụ ọgbụgba gbagburu ụmụaka ntaakara (nursery) dị iri abụọ n """""""" ọnụọgụ na mba Niger, n'izuụka gara aga.",Niger|LOC; n'izuụka gara aga|DATE
+NER-119,O wee bụrụ etu ahụ ka aka ndị uweojii steeti Anambra siri nwụchikọọ mmadụ abụọ a na-enyo enyo na aka ha dị n'ogbugbu ahụ e gburu otu nwa amadi a maara dịka Maazị Azubuike Ekwegbalu.,Anambra|LOC; Azubuike Ekwegbalu|PER
+NER-120,Obodo ederego duu n'ala Amerịka.,Amerịka|LOC
+NER-121,"Nke a bụ nke e mere ka ụwa mara site n'ozi onye na-ahụ maka mmekọrịta ọhaneze na ndị uweojii n'ime steeti Anambra, bụ Maazị Haruna Mohammed kụpụụrụ ndị nta akụkọ na nsonso a.",Anambra|LOC; Haruna Mohammed|PER
+NER-122,Ndị NGO bụ ndị malitere gbaba mgba ka emechie ịgba oru na mmegbu a na-emegbu umu nwaanyị na ụmụaka.,NGO|ORG
+NER-123,"N'okwu ya banyere nke a, onyeisi ụlọọrụ FRSC na steeti Anambra, bụ CC Adeoye A. Irelewuyi katọrọ ụdị ajọ ihe mberede okporoụzọ ahụ, kọwaa ya dịka nnukwu ihe ọdachi jọgburu onwe ya.",FRSC|ORG; Anambra|LOC; Adeoye A . Irelewuyi|PER
+NER-124,"Maazị Oti gara n'ihu mee ka a mara na a kpụpụla ndị ahụ ụlọ ikpe ma ka tụnyegodi ha n """""""" ụlọ mkpọrọ, ebe e bùgharịrị ikpe ha ka ọ dị n'abalị isii nke ọnwa Epùrè ahọ a.",Oti|PER; n'abalị isii nke ọnwa Epùrè ahọ a|DATE
+NER-125,"Oriaku Chizoba Onyeyiri bụ onye nwee ọdụ ebe a na-achọ mma """""""" beauty salon """""""" na njikọ ụzọ """""""" green tower """""""" Awka kwuru na ụfọdụ pọuda ụmụnwanyị na-ete nwere nnukwu ọghọm.",Chizoba Onyeyiri|PER; Awka|LOC
+NER-126,"Ndị ahụ e nyere onyinye nkwanyeùgwù ahụ gụnyèrè: Ọkammụta Benjamin O. Njelita, Flt.",Benjamin O . Njelita|PER
+NER-127,"Ya bụ nukwu ígwè na-enye ọkụ, bụ nke a rụpụtara site n'aka ụlọ ọrụ """""""" JOCARO Nig. Ltd., """""""" ma bụrụkwa nke íké ya dị KV iri abụọ.",JOCARO Nig|ORG
+NER-128,"Mmemme ibunye ya bụ ụlọ ọrụ akụrụngwa ahụ bụ nke e mere nso-nso a, ma bụrụkwa nke weere ọnọdụ n'obi gọọmenti dị n'Awka bụ isi obodo steeti ahụ.",n'Awka|LOC
+NER-129,A na-ekwu na e jidere ya oge ọ na-achọ ụzọ ọ ga-esi aga mba Somali maka isonyere ndị agha isi ekwe ọnwụ al-Shabab nke mba Somali.,Somali|LOC; al-Shabab|ORG; Somali|LOC
+NER-130,"Aka na-achị steeti Anambra, bụ Gọvanọ Willie Obianọ agbapeela ọrụ iguzòbe ụlọọgwụ ebe a ga na-elekọta akụrụ (kidney) mmadụ na Nnewi, dị n'okpuru ọchịchị ime obodo 'Nnewi North' nke steeti ahụ.",Anambra|LOC; Willie Obianọ|PER; Nnewi|LOC; 'Nnewi North'|LOC
+NER-131,Ọ rịọrọ ndị Ọraukwu ka ha gaa n'ihu n'ịkwado ịzọ ọchịchịṅya nke ugboro abụọ ma kwe ha nkwa na ọ gaghị agharịpụ ha.,Ọraukwu|LOC
+NER-132,Ọ gakwara n'ihu kwuo na ọ rụrụ ya iji kelee nwanne ya (fada) ahụ nwụrụ anwụ maka ihe ọma o mere ya n'afọ 2013.,n'afọ 2013|DATE
+NER-133,"Na steeti anyị bụ Anambra, gọọmentị ime obodo o metụtara bụ Ogbaru, Anambra West, Anambra East, Onitsha North, Onitsha South, Ayamelum na Awka North.",Anambra|LOC; Ogbaru|LOC; Anambra West|LOC; Anambra East|LOC; Onitsha North|LOC; Onitsha South|LOC; Ayamelum|LOC; Awka North|LOC
+NER-134,"Kemgbe Usman Baba kwuru okwu a, ọtụtụ ndị Igbo na-atụ ụjọ na ha amaghị mgbe ndị soja Naịjirịa ga-amalite gbagbuwe ndị Igbo dịka ha megoro na mbụ, n'ebe dị ịche ịche.",Usman Baba|PER; Naịjirịa|LOC
+NER-135,Maka na ndị na-achị obodo Nigeria achọghị ịma.,Nigeria|LOC
+NER-136,Otu onye nwa ya nwụrụ bụ Odom Abama kwuru na-egburu nwa ya nwoke na-agbanyeghị na o bụghị onye obodo ndị a na-ese okwu a.,Odom Abama|PER
+NER-137,"Ya bụ nwaanyị, bụ Oriakụ Ifeọma Obi, ka e kwùrù na ọ gbàrà ahọ iri atọ na anọ, ebe nwa ya nwoke ahụ dị naanị ọnwa asatọ.",Ifeọma Obi|PER
+NER-138,"Biko ka anyị leba anya na ndụmụọdụ Mazị Mbediọgụ, dịka o kwuru na ebe onye ọsọ ruru ka onye ije na kwa eru.",Mbediọgụ|PER
+NER-139,"Anyammiri na mkpu akwa wàrà n'Ọnịtsha na nso nso a, dịka otu ụlọ dàrà wee tipịa isi otu nwatakịrị na mpaghara 47 Modebe Street.",n'Ọnịtsha|LOC
+NER-140,"N'agbanyeghị na ọgbanihu Stéphane Sessègnon mepere inye goolu na nkeji ise, ọgbanihu ndị Lille, Victor Osimhen, sara goolu ahụ site na-adoba agbaa penariti dịka agba nke mbụ na abịa na njedebe.",Stéphane Sessègnon|PER; nkeji ise|DATE; Lille|ORG; Victor Osimhen|PER
+NER-141,Otu onye ọkaikpe na mba Amerịka atụọla nwa afọ ala Nigeria nga mkpụrụ.,Amerịka|LOC; Nigeria|LOC
+NER-142,"E mere emume ahụ n'ogige ebe a na-alụ """""""" Blessed Iwene Tansi Priests Center, """""""" Nnewi.",Blessed Iwene Tansi Priests Center|LOC; Nnewi|LOC
+NER-143,Ajax jupụtara n'ike dịka Neres kpara Dani Carvajal n'akụkụ ebe Tadic mekwara otu ihe ahụ dịka ọ dọkpụgharịrị Casemiro na-etiti ama egwuregwu ahụ tupu onye bọọlụ ahụ maka goolu nke abụọ.,Ajax|ORG; Neres|PER; Dani Carvajal|PER; Tadic|PER; Casemiro|PER
+NER-144,"Ka ọ na-anabata ndị ahụ n'obi gọọmenti dị n'Awka, Dọkịnta Okeke kwuru hoohaa na iwepụta gọvanọ site na mpaghara na mpaghara na steeti ahụ so n'otuṅụzọ e si akwalite ezi ọchịchị na udo tọrọ atọ.",n'Awka|LOC; Okeke|PER
+NER-145,"Ọnụ na-ekwuru ndị uweojii na steeti ahụ bu Loveth Odah kwenyere na mwakpo mere, mana ọ sị na ọ bu otu nwoke di afọ iri asaa na ise nwụrụ site na ya.",Loveth Odah|PER
+NER-146,Anyị hụtara omenaala ndị Amerịka n'isi ụtụtụ taa na New York.,Amerịka|LOC; n'isi ụtụtụ taa|DATE; New York|LOC
+NER-147,"Oge itinye akwụkwọ bụ izu isii mere ka ụlọọrụ PTDF nweta akwụkwọ site n'aka mmadụ puku iri na iteghete, narị atọ na iri atọ.",PTDF|ORG
+NER-148,Mkpu akwa dàrà nsonso a n'Ọka (Awka) bụ isi obodo steeti Anambra dịka ọkụ ọgbụgba dabidoro ma gbarikọọ ụlọ abụọ na ihe dị iche iche dị n'ime ha.,n'Ọka|LOC; Awka|LOC; Anambra|LOC
+NER-149,"Anyammiri wụsịrịnnọọ ka mmiri ozuzo ụbọchị Tuzdee na steeti Oyo, dịka ọkụ ọgbụgba dabidoro ma gbarikọọ ọtụtụ ngwaahịa na ihe ndị ọzọ gburu ego ruru nde kwuru nde naịra n'ahịa Sabo dị na steeti ahụ.",ụbọchị Tuzdee|DATE; Oyo|LOC; n'ahịa Sabo|LOC
+NER-150,"Amunike kwuru n'e kwesirị ihazigharị otu Golden Eaglets tupu a malite asọmụmpi egwuregwu bọọlụ FIFA maka ndị na-erubeghị afọ 17, nke a na-akwado inwe na mba Chile.",Amunike|PER; Golden Eaglets|ORG; FIFA|ORG; Chile|LOC
+NER-151,"Nwatakịrị nwanyị a bụ onye nke a wakporo ma tọrọ ya na ụmụakwụkwọ dị otu nari na iri site na """""""" Government Girls Science and Technical College (GGSTC) """""""" Dapchi, nke dị na Yobe.",Government Girls Science and Technical College|ORG; GGSTC|ORG; Dapchi|LOC; Yobe|LOC
+NER-152,"Ma na ndụ ma n """""""" ọnwụ, Chief Osita Ọsadebe bụ agụ Igbo na-eche mba!",Osita Ọsadebe|PER
+NER-153,"Amokachi agbago bọọlụ na mba Tọki, Briten, na Beljọm.",Amokachi|PER; Tọki|LOC; Briten|LOC; Beljọm|LOC
+NER-154,"Onyeisi uweojii ahụ, bụ AIG Garba Mukaddas, bụ onye bịara ka ọ gachara mkpụrụ ọnwa olenaole isi ụlọọrụ uweojii ahụ nọrọ n'enweghị onyeisi nọ n'ebe ahụ kpọmkwem elekọta ya.",Garba Mukaddas|PER
+NER-155,"Aka na-achị steeti Anambra, bụ Gọvanọ Willie Obiano agbapeela amụma inye ọzụzụ maka nchekwa imeime obodo dị iche iche na steeti ahụ.",Anambra|LOC; Willie Obiano|PER
+NER-156,Ọ sị na ya bụ 'onye apụtakwụna iro' ga amalite n'elekere isii nke ọnụ ụtụtụ wee ruo elekere isii nke mgbede bido ụbọchị Tuuzdee wee ruo ụbọchị Tọọzdee.,n'elekere isii nke ọnụ ụtụtụ wee ruo elekere isii nke mgbede|DATE; ụbọchị Tuuzdee|DATE; ụbọchị Tọọzdee|DATE
+NER-157,"Ma na nkeji nke iri na asaa, ndị Uganda bụ na-esi ọnwụ imeri asọmpi ahụ nyere goolu site n'aka John Alou bụ onye ewebatara ewebata dịka oji isi manye bọọlụ ahụ n'ọnụ goolu.",nkeji nke iri na asaa|DATE; Uganda|LOC; John Alou|PER
+NER-158,"Ma dịka mgbọ si na mpụta afọ Terkura gafee, Joshua enwetachaghị ụdị chi ọma ahụ dịka a gbara ya egbe ma gbukwaa ya mma n'aka na ụkwụ. """"""""",Terkura|PER; Joshua|PER
+NER-159,"N'okwu ya n'ebe ahụ, Dọkịta Udeze chètààrà ụmụnwaanyị sonyere na mmemme ahụ na oge agaala mgbe a na-ahụta ịzụ nwaanyị n'akwụkwọ dịka imefù ego, ma kọwaa ụmụnwaanyị dịka ndị nwere ọtụtụ ọrụ n'ịkwàlite mmepe obodo.",Udeze|PER
+NER-160,"Nke a bụ isi sekpụ ntị n'okwuchukwu ofufè nrò akwamozu Emmanuel Ezike, bụ nke weere ọnọdụ nso-nso a n'ezinụlọ be ya dị n'Amichi, n'okpuru ọchịchị ime obodo 'Nnewi South' nke steeti Anambra.",Emmanuel Ezike|PER; n'Amichi|LOC; 'Nnewi South'|LOC; Anambra|LOC
+NER-161,"Ozi si n'aka ndi uweojii kọwara na ndị uweojii Ikole """""""" Police Station """""""" ebutela ozu ya ma na emezi nnyocha dị na ya.","Ikole """""""" Police Station|LOC"
+NER-162,"Onye ntaakụkọ kwuru na mmadụ abụọ aha ha bụ Sunday Odom, dị afọ iri abụọ na anọ bụ onye obodo Onunwakpu, na Emmanuel Uguru nke Ndiegede bụ ndị nwụrụ n """""""" ọgụ gbasara ala a.",Sunday Odom|PER; Onunwakpu|LOC; Emmanuel Uguru|PER; Ndiegede|LOC
+NER-163,"Oche goolu ndị Uganda, Jack Komakech, chere bọọlụ Fawaz na Ubani ka ọ fọdụrụ nkeji abụọ ka ọkara nke mbụ gwụ.",Uganda|LOC; Jack Komakech|PER; Fawaz|PER; Ubani|PER; nkeji abụọ ka ọkara nke mbụ|DATE
+NER-164,O kwuru na ọ bịara ịnọnyere Igwe Agulezechukwu na ya bụ oke mmemme.,Agulezechukwu|LOC
+NER-165,"Andrew Kamapayi dọrọ ndị na-anya ụgbọala aka na ntị megide ịgba oke ọsọ na isi n'ụzọ ekwesighị ekwesi wee na-agbafè onye ọzọ, ọkachasị n'ebe gbagọrọ agbagọ.",Andrew Kamapayi|PER
+NER-166,"Ndị Oche Goolu: Moez Ben Cherifia, Yassine Bonnou, Mohamed El Shenaway, Sylvain Gbohouo, Rais M """""""" bolhi, Edouard Mendy, Richard Ofori, Andre Onana, Denis Onyango, Francis Uzoho","Moez Ben Cherifia|PER; Yassine Bonnou|PER; Mohamed El Shenaway|PER; Sylvain Gbohouo|PER; Rais M """""""" bolhi|PER; Edouard Mendy|PER; Richard Ofori|PER; Andre Onana|PER; Denis Onyango|PER; Francis Uzoho|PER"
+NER-167,Ndị obodo Agụleri dị n'okpuru ọchịchị ime obodo 'Anambra East' nke steeti Anambra nọrọ na nsonso a wee mee emume ịgba Ọvala nke ya bụ nnukwu obodo.,Agụleri|LOC; 'Anambra East'|LOC; Anambra|LOC
+NER-168,"Onyeisi Ụlọọrụ NNPC, Malam Mele Kyari, kwuru na ụlọọrụ ahụ ga-aga n'ihu ịtụnye ụtụ nke nke ha n'ebe mmepe na ọganihu nke ngalaba akwụkwọ, iji were hụ na Naijiria dị ukwu.",NNPC|ORG; Mele Kyari|PER; Naijiria|LOC
+NER-169,"Ya were bụrụ ihe kọwara otu nwa amadị a, bụ Anthony Joshua, siri tichaa akpa àjà ma tigbue Andy Ruiz Jr, na asọmpi ha abụọ nwere.",Anthony Joshua|PER; Andy Ruiz Jr|PER
+NER-170,"According to Onogwu, during the raid, four of the bandits were arrested, while ten of their guard dogs were killed.",Onogwu|PER
+NER-171,"Ihe a m na-agwa gị mèrè n'okpuru Mango dị na be m, n'Udoka Esteeti.",n'Udoka Esteeti|LOC
+NER-172,"Mkpebi ịkụtù ụlọ ahụ bụ nke e kwupụtàrà site n'ọnụ Maazị Chike Maduekwe, bụ onyeisi ụlọọrụ 'Anambra State Physical Planning Board (ANSPPB) ', n'okwu ya banyere ya bụ ụlọ.",Chike Maduekwe|PER; 'Anambra State Physical Planning Board|ORG; ANSPPB|ORG
+NER-173,"Ụlọikpe ukwu nọ n'Abuja nọrọ n """""""" ụbọchị Wenezde kweta ịnụ mkpesa dị n'akwụkwọ nke otuonye ndorọndọrọ ọchịchị gbara iji chutuo Uzodinma n'oche Gọvanọ Imo Steeti.",n'Abuja|LOC; ụbọchị Wenezde|DATE; Uzodinma|PER; Imo|LOC
+NER-174,"Ụmụakwụkwọ ahụ ka e kwuru na ha gara ebe ahụ itinye ike n'ekwentị ha n'ihi abụbọ ọrụ nke ịdọ aka na ntị """""""" Nigeria Labour Congress """""""" gbara abalị ise nke mere na ọkụ adịghị na steeti ahụ niile.",Nigeria Labour Congress|ORG
+NER-175,"Nnukwu ihe akụkọ ọgbọgba ama mèrè na nsonso a, dịka mmadụ isii gbanahịrị ọnwụ ike ma jiri ndụ ha pụta oge otu nnukwu ụlọelu ọzọ dara na steeti Anambra.",Anambra|LOC
+NER-176,"Ibeto, onye bụ onye isi """""""" CEO Ibeto Group, """""""" nyere ezi nkwado ma kwekwa nkwa ịhụ na a lụchara ya bụ ọlụ n'oge.",Ibeto|PER; Ibeto Group|ORG
+NER-177,"Maazị Oyeyemi kọwara na e mechaara tọhapụgodi ndị ohi ahụ ka ha laruo ụlọ wee chighata n'ihi abụbọ ọrụ ahụ ndị ọrụ ikpe gbara na nsonso a, nke mere na e nweghị ike ịkpụpụ ha ụlọikpe n'oge ahụ.",Oyeyemi|PER
+NER-178,"Ya bụ akụrụngwa ígwè nke a ga-eji wee kụọ elu ụlọ ahụ gbamgbam, ka Dọkịta Okeke mere ka a mara na ọ ga-enye aka ime ka a gbapụ ọrụ ahụ ọsọ.",Okeke|PER
+NER-179,Ndị uwe ojii na ndị ọlụ nchekwa nke mba Spen ji ụgbọelu helịkọpta na-efeghara n'ebe niile ahụ a na-eme ngagharị iwe.,Spen|LOC
+NER-180,"Igwe Nnanyerugo kwukwara na udo ga-ebido n'ezinaulo ha, ruo ụmụnna wee pụta n'obodo.",Nnanyerugo|PER
+NER-181,Aka na-achị steeti Anambra bụ Gọvanọ Willie Obianọ ekpebiela ma kwuwaa na ọchịchị steeti ahụ wàtàrà ọgọdọ ịnapụtasị na inwetàghàchi ala gọọmenti Anambra ndị mmadụ kpààrà na mpaghara ebe dị iche iche na steeti ahụ.,Anambra|LOC; Willie Obianọ|PER; Anambra|LOC
+NER-182,awara-awara ahụ siri Enugu Gaa Ọnịtsha.,Enugu|LOC; Ọnịtsha|LOC
+NER-183,"A na-atụ anya na Papadopoulos na-enyere Mueller aka n """""""" ọlụ nnyocha ya kemgbe ahụ, maka ịwetunata ntaramafụfụ dịrị ya na mkpọrọ.",Papadopoulos|PER; Mueller|PER
+NER-184,"E MEELA ka a mara na oge adịghị anya, na ọrụ ga-akụrụ ọnụ n """""""" àkwà mmiri Nengo ahụ a na-arụ na Nteje dị n'okpuru ọchịchị Oyi nke steeti Anambra.",àkwà mmiri Nengo|LOC; Nteje|LOC; Oyi|LOC; Anambra|LOC
+NER-185,"N'akụkọ ọzọ dịkwa ka ibe ya, ndị ọrụ NSCDC ahụ nọkwara na nsonso a wee jide otu onye a na-enyo ènyò na ọ bụ onye otu nzuzo.",NSCDC|ORG
+NER-186,"Oriakụ Victoria Nwoye ka e kwuru na ọ rụbụrụ ọrụ n'ụlọ ikpe ntà ala anyị, bụ 'Customary Court' dị n'Abuja, ebe Maazị Samuel Anịmonye bụ onye ọrụ ikpe na-arụbụ nke ya dịka onye nnọrọ onwe.",Victoria Nwoye|PER; n'Abuja|LOC; Samuel Anịmonye|PER
+NER-187,"Ndị ọzọ sonyere n """""""" ọgbakọ ahụ gụnyere ode akwụkwọ izugbe steeti ahụ, bụ Ọkammụta Solo Chukwuobelụ, onyeisi ndị ọlụ nye gọvanọ, bụ Maazị Primus Ọdịlị, tinyere ndị ọzọ.",Solo Chukwuobelụ|PER; Primus Ọdịlị|PER
+NER-188,"Ọ dụkwara ndị na-atụ akwụkwọ ka ha mezuputa ezi ebumnobi nke Dim Chukwuemeka Ọdụmegwu Ojukwu lagoro mmụọ, site n'ịtụnyere otu pati APGA.",Dim Chukwuemeka Ọdụmegwu Ojukwu|PER; APGA|ORG
+NER-189,"N """""""" ụbọchị taa ka soja ụmụ Igbo abụọ a, zara oku ọnwụ.",taa|DATE
+NER-190,"Na nkeji nke iri ise na asatọ, Andrew Kawooya gbara bọọlụ kụrụ n'ọnụ goolu Sunday Stephen site na adọba agbaa.",nkeji nke iri ise na asatọ|DATE; Andrew Kawooya|PER; Sunday Stephen|PER
+NER-191,"Mba Kanada eweghachina onye Praịm Mịnịsta mba ahụ bụ Justin Trudeau n """""""" ọkwa ọchịchị.",Kanada|LOC; Justin Trudeau|PER
+NER-192,Okwu Chief Stephen Osita Ọsadebe bụ abụ ọma dị nsọ bụrụ kwa eziokwu.,Stephen Osita Ọsadebe|PER
+NER-193,Ndị gọvanọ ise nke mpaghara ndịda-ọwụwa anyanwụ ala anyị akatọọna mwakpo ahụ ndị ọrụ agha ala anyị wakporo ụlọ onye ndu ndị otu IPOB ma kwuo na nke ahụ ekwesighị ekwesi chaa chaa.,IPOB|ORG
+NER-194,"Na nzaghachi, Gọvanọ Obianọ, onye nabàtàrà ya bụ nwa amadi n'ụzọ pụrụ iche, kèlèrè ya maka ịbịa kpọtụrụ ya, maka na a na-esi n'ụlọ mara mma wee pụba ama.",Obianọ|PER
+NER-195,"Nke a mere n'abalị ụnyaa, mgbe ndị agha mba Amerịka wakporo Baghdadi n'ebe o jiri mere ebe nzuzo na mpaghara ugwu mba Sirịa.",n'abalị ụnyaa|DATE; Amerịka|LOC; Baghdadi|PER; Sirịa|LOC
+NER-196,"Taa bụ Nwenezdee, ndị uwe ojii kwuru na, site n'ihe vidio ndị rutere ha aka, ha ahụtagorị mgbe otu nwoke dọwara akpa ebe ahụ ogbunigwe ahụ gbawara, kama na ha achọpụtabeghị onye ọ bụ.",Taa|DATE; Nwenezdee|DATE
+NER-197,"Ọkammụta Godson Okafor; Sinetọ Obinna Ogba; Dọkịta Nelson Omenugha, tinyere ọtụtụ ndị ọzọ.",Godson Okafor|PER; Obinna Ogba|PER; Nelson Omenugha|PER
+NER-198,"A hụkwara ya anya ọzọ na mgbede Fraịdee ebe ya na ndị enyi ya na-enwe añụrị n """""""" ụlọ oriri n """""""" ọñụñụ Beverly Hilton.",mgbede Fraịdee|DATE; Beverly Hilton|ORG
+NER-199,N'okpuru ndú Gọvanọ Willie Obianọ ka a malitere imepụta osikapa Anambra a na-akpọ 'Anambra Rice' n'asụsụ bekee; màlite ibupu ụgụ na akwụkwọ nri ndị ọzọ na mba ofesi.,Willie Obianọ|PER; Anambra|LOC; 'Anambra|LOC
+NER-200,"O mekwazịrị ka a mara na ọ bụ nwa nwaanyị ahụ nwụrụ anwụ, bụ Maazị Chibueze Oparaocha ka ha nyefere ego ahụ n'aka, oge o dechaara ma binye aka n'akwụkwọ n'ụlọọrụ ahụ.",Chibueze Oparaocha|PER
