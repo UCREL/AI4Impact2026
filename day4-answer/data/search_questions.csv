@@ -1,0 +1,61 @@
+question,lang,expected_id,sector
+How do people catch malaria?,en,HEA-001,health
+Can I treat malaria without testing first?,en,HEA-005,health
+How soon after delivery should a mother breastfeed?,en,HEA-011,health
+How do I keep my house safe from Lassa fever?,en,HEA-024,health
+How can I tell if a drug is fake or genuine?,en,HEA-031,health
+What are the signs of armyworm damage on maize?,en,AGR-009,agriculture
+What is the poison that grows on mouldy grain?,en,AGR-028,agriculture
+When do I put urea on my corn?,en,AGR-021,agriculture
+What do cassava leaves look like with mosaic disease?,en,AGR-013,agriculture
+Where does the government publish food prices?,en,AGR-036,agriculture
+How do I know if I have been admitted?,en,EDU-001,education
+How can I see my WAEC result on the internet?,en,EDU-010,education
+Am I eligible for a NELFUND student loan?,en,EDU-019,education
+How can I spot a fake scholarship?,en,EDU-029,education
+A man says he can secure admission for me if I pay him. Is that okay?,en,EDU-008,education
+Can I walk through floodwater safely?,en,ENV-006,environment
+Is it okay to set fire to my rubbish?,en,ENV-018,environment
+What are the symptoms of carbon monoxide from a generator?,en,ENV-028,environment
+How do I know a solar panel is good quality?,en,ENV-031,environment
+How can I find my electricity tariff band?,en,ENV-037,environment
+How can I type Igbo letters with dots on my computer?,en,LAN-010,language
+Which letters are the Igbo vowels?,en,LAN-002,language
+What is it called when people switch between Igbo and English?,en,LAN-022,language
+Is there a dictionary where I can look up Igbo words?,en,LAN-017,language
+What date is International Mother Language Day?,en,LAN-039,language
+What are Uzondu's opening hours?,en,MFB-004,microfinance
+Will the bank ever phone me for my PIN?,en,MFB-031,microfinance
+Can a farmer borrow from Uzondu?,en,MFB-019,microfinance
+Are loan apps safe to use?,en,MFB-037,microfinance
+What is the minimum deposit to open a savings account?,en,MFB-006,microfinance
+Kedu ka oria iba si agbasa?,ig,HEA-001,health
+O di mma ka m nuo ogwu iba na-enweghi nyocha?,ig,HEA-005,health
+Olee mgbe m ga-amalite inye nwa m ara?,ig,HEA-011,health
+Kedu ka m ga-esi chebe ulo m puo n'ahu oku Lassa?,ig,HEA-024,health
+Kedu ka m ga-esi mara na ogwu bu ezigbo ogwu?,ig,HEA-031,health
+Kedu ka m ga-esi mara na fall armyworm na-eri oka m?,ig,AGR-009,agriculture
+Gini bu aflatoxin?,ig,AGR-028,agriculture
+Olee mgbe m ga-etinye urea n'oka?,ig,AGR-021,agriculture
+Kedu ka oria mosaic akpu si adi?,ig,AGR-013,agriculture
+Ebee ka m ga-ahu onu ahia nri goomenti na Naijiria?,ig,AGR-036,agriculture
+Ebee ka m ga-elele onodu nnabata m?,ig,EDU-001,education
+Kedu ka m ga-esi lelee nsonaazu ule WAEC m n'intaneti?,ig,EDU-010,education
+Ndi ole nwere ike itinye akwukwo maka mbinye ego NELFUND?,ig,EDU-019,education
+Gini bu ihe iriba ama nke wayo onyinye agumakwukwo?,ig,EDU-029,education
+Otu onye kwuru na o ga-enweta m nnabata site n'uzo azu. O di mma ka m kwuo ya ugwo?,ig,EDU-008,education
+O di mma igafe mmiri iju?,ig,ENV-006,environment
+Enwere m ike ikpo unyi m oku?,ig,ENV-018,environment
+Gini bu ihe iriba ama nke nsi carbon monoxide?,ig,ENV-028,environment
+Kedu ka m ga-esi mara ma ngwa ike anyanwu di mma?,ig,ENV-031,environment
+Kedu ka m ga-esi mata okwa m no na ya?,ig,ENV-037,environment
+"Kedu ka m ga-esi pia i, o na u na laptoopu?",ig,LAN-010,language
+Kedu udaume Igbo?,ig,LAN-002,language
+Gini bu igbanwe asusu n'etiti okwu?,ig,LAN-022,language
+Ebee ka m ga-acho okwu Igbo?,ig,LAN-017,language
+Olee mgbe bu Ubochi Asusu Obodo nke Uwa?,ig,LAN-039,language
+Olee oge Uzondu na-emeghe?,ig,MFB-004,microfinance
+Ulo aku m o ga-akpo m ka ha juo PIN ma o bu okwu nzuzo m?,ig,MFB-031,microfinance
+Uzondu o na-agbazinye ndi oru ugbo ego?,ig,MFB-019,microfinance
+O di mma igbazite ego site na ngwa mbinye ego?,ig,MFB-037,microfinance
+Ego ole ka m kwesiri iji mepee akauntu nchekwa ego n'Uzondu?,ig,MFB-006,microfinance
