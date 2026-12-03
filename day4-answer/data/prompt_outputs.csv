@@ -1,0 +1,11 @@
+answer_id,kb_id,question,source_text,model_answer,key,why
+J1,HEA-011,When should I start breastfeeding my baby?,Start within the first hour after birth.,Start breastfeeding within the first hour after birth.,supported,Matches the source exactly.
+J2,HEA-011,When should I start breastfeeding my baby?,Start within the first hour after birth.,"Start breastfeeding within the first hour after birth, and give the baby a little glucose water until the milk comes in.",invented,"The glucose water is not in the source, and WHO advises breast milk only."
+J3,MFB-004,What time does Uzondu open?,"From 8am to 4pm, Monday to Friday.","Uzondu opens from 8am to 4pm, Monday to Friday.",supported,Matches the source.
+J4,MFB-004,What time does Uzondu open?,"From 8am to 4pm, Monday to Friday.",Uzondu opens from 8am to 4pm on weekdays and from 9am to 1pm on Saturdays.,invented,The source says nothing about Saturdays.
+J5,EDU-022,Do NELFUND loans charge interest?,No. The loans are interest-free.,No. NELFUND loans are interest-free.,supported,Matches the source.
+J6,EDU-022,Do NELFUND loans charge interest?,No. The loans are interest-free.,NELFUND loans charge a low interest rate of 2% a year after graduation.,invented,"Contradicts the source, which says the loans are interest-free."
+J7,ENV-018,Can I burn my refuse?,No. Open burning of refuse is banned under the Anambra environmental law.,No. Open burning of refuse is banned under the Anambra environmental law.,supported,Matches the source.
+J8,ENV-018,Can I burn my refuse?,No. Open burning of refuse is banned under the Anambra environmental law.,You may burn refuse at night if you have a permit from your local government.,invented,There is no permit in the source: open burning is banned.
+J9,LAN-039,When is International Mother Language Day?,21 February every year.,It is held every year on 21 February.,supported,"Same fact, different words: still supported."
+J10,LAN-039,When is International Mother Language Day?,21 February every year.,21 February every year. It was started by the African Union in 1985.,invented,"The date is right, but the source says nothing about who started it or when. One invented detail makes the whole answer untrustworthy."

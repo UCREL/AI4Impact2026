@@ -1,6 +1,6 @@
 # Day 4 · Thursday 3 December 2026 · Answer
 
-**Anchor talk (10:00):** Evaluating language models in Yoruba, Igbo and Hausa: lessons from IrokoBench (Inioluwa Atanda)
+**Anchor talk (10:00, remote):** Evaluating language models in Yoruba, Igbo and Hausa: lessons from IrokoBench (Inioluwa Atanda)
 
 | Lab | Time | What you do |
 | --- | --- | --- |
